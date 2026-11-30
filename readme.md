@@ -382,7 +382,7 @@ Independents plugins are listed here.
 - [Navigation bar](https://github.com/hugotomazi/navigation-bar) - Manipulation and control of the navigation bar visibility.
 - [Oauth2](https://github.com/moberwasserlechner/capacitor-oauth2) - Generic OAuth 2 client plugin. It let you configure the OAuth parameters yourself instead of using SDKs.
 - [Play Games](https://github.com/byVik/capacitor-plugins/tree/main/packages/play-games) - Google Play Games Services v2: sign-in, leaderboards, achievements and saved games.
-- [Playlist](https://github.com/phiamo/capacitor-plugin-playlist) - Native support for audio playlists, background support, and lock screen controls.
+- [Playlist](https://github.com/phiamo/capacitor-plugin-playlist) - Native audio playlists with background playback, lock-screen controls, video handoff, and Widevine/FairPlay DRM.
 - [PQ Secure Storage](https://github.com/jimcase/capacitor-pq-secure-storage) - Post-quantum signing (ML-DSA) and key encapsulation (ML-KEM) with keys held in the iOS Secure Enclave and the Android Keystore, plus biometric-gated secure storage.
 - [Print](https://github.com/leoruhland/capacitor-print) - Send WebView content to connected printers.
 - [Rate app](https://github.com/Nodonisko/capacitor-rate-app) - Let users rate your app using native rate app dialog for both Android and iOS.
@@ -399,6 +399,7 @@ Independents plugins are listed here.
 - [UDP](https://github.com/brugsel/capacitor-udp) - Support both IPv6 and IPv4, multicast and broadcast.
 - [UMP Consent](https://github.com/byVik/capacitor-plugins/tree/main/packages/ump-consent) - Google UMP consent form with Consent Mode v2 mapping, no AdMob plugin required.
 - [Video player](https://github.com/jepiqueau/capacitor-video-player) - Play a video full-screen on iOS, Android, Web and Electron platforms.
+- [Video player (DWBN)](https://github.com/phiamo/capacitor-video-player) - Full-screen native video with HLS, DASH, subtitles, picture-in-picture, Chromecast and Widevine DRM.
 - [Zalo login](https://github.com/kmasterycsl/capacitor-zalo-login) - Authentication plugin for Vietnamese social network.
 - [Photo library](https://github.com/diiiary/capacitor-plugin-photo-library) - Get all the images from system album.
 - [WebSocket Client](https://github.com/OrdinarySF/capacitor-websocket-client) - Native client for real-time bidirectional communication.
