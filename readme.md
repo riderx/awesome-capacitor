@@ -399,6 +399,7 @@ Independents plugins are listed here.
 - [UDP](https://github.com/brugsel/capacitor-udp) - Support both IPv6 and IPv4, multicast and broadcast.
 - [UMP Consent](https://github.com/byVik/capacitor-plugins/tree/main/packages/ump-consent) - Google UMP consent form with Consent Mode v2 mapping, no AdMob plugin required.
 - [Video player](https://github.com/jepiqueau/capacitor-video-player) - Play a video full-screen on iOS, Android, Web and Electron platforms.
+- [Warehouse Barcode Scanner](https://github.com/snxstudio/capacitor-scanner) - Barcode and QR scanner for long, dense labels, with an aiming box, multi-frame confirmation, expected-code checks and continuous scanning on Android and iOS.
 - [Zalo login](https://github.com/kmasterycsl/capacitor-zalo-login) - Authentication plugin for Vietnamese social network.
 - [Photo library](https://github.com/diiiary/capacitor-plugin-photo-library) - Get all the images from system album.
 - [WebSocket Client](https://github.com/OrdinarySF/capacitor-websocket-client) - Native client for real-time bidirectional communication.
